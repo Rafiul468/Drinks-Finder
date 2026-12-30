@@ -1,0 +1,143 @@
+body {
+    margin: 0;
+    background-color: #d4d4d3;
+    color: #222121;
+}
+.search-box{
+    text-align: center;
+    margin: 20px;
+    
+}
+
+.search-box input{
+    width: 300px;
+    padding: 8px;
+}
+.search-box button{
+    cursor:pointer;
+    padding: 8px 16px;
+    color: #110e0e;
+}
+.main-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 50px;
+}
+.cart-container{
+    width: 500px;
+    height: 550px;
+    position: sticky;
+    top: 20px;
+    overflow-y: auto;
+    flex-shrink: 0;
+    box-shadow: 5px 5px 9px rgb(16, 16, 16);
+    text-align: center;
+}
+
+.product-container{
+    flex: 1;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+    text-align: center;
+    
+}
+
+.group-list{
+    text-align: left;
+    padding: 0 10px;
+}
+.group-item{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+    padding: 6px ;
+    border-bottom: 1px solid rgb(49, 48, 48);
+}
+
+.group-item span{
+    width: 60px;
+    text-align: center;
+}
+.group-item img{
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.card{
+    border: 1px solid rgb(49, 47, 47) ;
+    padding: 10px;
+    position: relative;
+    left: 15px;
+}
+
+.card button{
+    cursor: pointer;
+}
+.card-img{
+    width: 250px;
+}
+
+.modal{
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+}
+.modal-content{
+    background: white;
+    color: black;
+    width: 90%;
+    max-width: 400px;
+    max-height: 80vh;
+    overflow-y: auto;
+    padding: 20px;
+
+}
+
+.modal-content img{
+    width: 150px;
+}
+
+.sl-img-name{
+    display: grid;
+    grid-template-columns: 170px 70px 1fr;
+    align-items: flex-start;
+    padding: 5px;
+    gap: 35px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid black;
+}
+
+.total-cart{
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    padding: 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.drink-count{
+    background-color: rgb(150, 144, 144);
+    padding: 3px 10px;
+    margin-left: 8px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.add-btn{
+    cursor: pointer;
+}
+.add-btn:disabled{
+    background-color: rgb(72, 68, 68);
+    color: white;
+    cursor: not-allowed;
+    opacity: 0.7;
+}

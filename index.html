@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drinks-Finder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <div class="search-box">
+        <input type="text" id="search-input" placeholder="search drink name" />
+        <button id="search-btn">Search</button>
+    </div>
+
+
+    <div class="main-container">
+        <div id="product-container" class="product-container"></div>
+        <div class="cart-container">
+            
+            <p class="total-cart">Total Cart: <span class="drink-count" id="drink-count">0</span></p>
+            <div class="sl-img-name">
+                <h4>SL</h4>
+                <h4>Image </h4>
+                <h4>Name </h4>
+            </div>
+            <div id="group-list"></div>
+        </div>
+    </div>
+
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <button id="close-btn">Close</button>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+  </body>
+</html>
